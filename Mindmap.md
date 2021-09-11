@@ -1,4 +1,4 @@
- ![Mindmap](/Downloads/Portable Backup Mindmap.png)
+ ![Mindmap](https://github.com/Eckmatt/ChamplainCapstone/blob/main/Portable%20Backup%20Mindmap.png)
 
 # Portable Backup
 ## Raspberry Pi
