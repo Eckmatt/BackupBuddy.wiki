@@ -1,5 +1,4 @@
-![](https://drive.google.com/file/d/10yQywCoBo7ZfSwnghqZleFyHMDoTdBOr/view?usp=sharing)
-
+ ![Mindmap](/Downloads/Portable Backup Mindmap.png)
 
 # Portable Backup
 ## Raspberry Pi
