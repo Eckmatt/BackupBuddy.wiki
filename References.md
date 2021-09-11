@@ -4,7 +4,7 @@
 |  |  |
 | [2](references#2) | [Kumar, Kunal, and Christian Stankowic. VMware VSphere Essentials. [Electronic Resource]. 1st edition, Packt Publishing, 2015. EBSCOhost](https://ebookcentral-proquest-com.cobalt.champlain.edu/lib/champlain/detail.action?docID=1441778).
 | |   |
-| [3](references#3) | Liebowitz, Matt, et al. VMware VSphere Performance. [Electronic Resource] : Designing CPU, Memory, Storage, and Networking for Performance-Intensive Workloads. Wiley/Sybex, 2014.
+| [3](references#3) | [Liebowitz, Matt, et al. VMware VSphere Performance. [Electronic Resource] : Designing CPU, Memory, Storage, and Networking for Performance-Intensive Workloads. Wiley/Sybex, 2014.](search-ebscohost-com.cobalt.champlain.edu/login.aspx?direct=true&db=cat08107a&AN=cclc.b1584987&site=eds-live&scope=site.)
 | |  |
 | [4](references#4) | 
 | |
