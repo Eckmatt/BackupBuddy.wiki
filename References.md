@@ -1,0 +1,10 @@
+| | Citation |
+| -- | -- |
+| [1](references#1) | [Bunch, Cody. Automating VSphere: With VMware VCenter Orchestrator. [Electronic Resource]. 1st edition, VMware Press, 2012. EBSCOhost](https://eds-b-ebscohost-com.cobalt.champlain.edu/eds/detail/detail?vid=1&sid=1e2634ce-51e6-4bec-964b-6bfc80b6679d%40pdc-v-sessmgr03&bdata=JnNpdGU9ZWRzLWxpdmUmc2NvcGU9c2l0ZQ%3d%3d#AN=cclc.b1870552&db=cat08107a). 
+|  |  |
+| [2](references#2) | [Kumar, Kunal, and Christian Stankowic. VMware VSphere Essentials. [Electronic Resource]. 1st edition, Packt Publishing, 2015. EBSCOhost](https://ebookcentral-proquest-com.cobalt.champlain.edu/lib/champlain/detail.action?docID=1441778).
+| |   |
+| [3](references#3) | Liebowitz, Matt, et al. VMware VSphere Performance. [Electronic Resource] : Designing CPU, Memory, Storage, and Networking for Performance-Intensive Workloads. Wiley/Sybex, 2014.
+| |  |
+| [4](references#4) | 
+| |
