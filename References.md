@@ -6,5 +6,13 @@
 | |   |
 | [3](references#3) | [Liebowitz, Matt, et al. VMware VSphere Performance. [Electronic Resource] : Designing CPU, Memory, Storage, and Networking for Performance-Intensive Workloads. Wiley/Sybex, 2014.](search-ebscohost-com.cobalt.champlain.edu/login.aspx?direct=true&db=cat08107a&AN=cclc.b1584987&site=eds-live&scope=site.)
 | |  |
-| [4](references#4) | 
+| [4](references#4) | sdwheeler. (n.d.). Alternate ways to install powershell on linux—Powershell. Retrieved October 13, 2021, from https://docs.microsoft.com/en-us/powershell/scripting/install/install-other-linux
+| |  |
+| [5](references#5) | adegeo. (n.d.). Install. Net on ubuntu—. Net. Retrieved October 13, 2021, from https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu
+| |  |
+| [6](references#6) | adegeo. (n.d.). Install. Net on linux with snap—. Net. Retrieved October 13, 2021, from https://docs.microsoft.com/en-us/dotnet/core/install/linux-snap
+| |  |
+| [7](references#7) | adegeo. (n.d.). Install. Net on ubuntu—. Net. Retrieved October 13, 2021, from https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu
+| |  |
+| [8](references#8) | Cannot run dotnet command after installing 5.0 preview using snap · Issue #4446 · dotnet/core. (n.d.). GitHub. Retrieved October 13, 2021, from https://github.com/dotnet/core/issues/4446
 | |
