@@ -1,0 +1,7 @@
+### Introduction
+For Design Project 2, I wanted to get started on scripting - I wanted to create the individual programs that would make this project work, while starting to think about how I was going to combine them all together.
+
+
+
+### Work Done (Written 10/14/2021)
+I meant to start working on this way earlier, however, I have been really busy with school work and I am only really getting to this now. That being said, I've come up with some good ideas. I'm still working on this script, but I've managed to figure out how the vCenter script will work - The user will provide a list of names of virtual machines, the script will then create snapshots of those vms, create linked clones off the snapshots, and then export the linked clones as OVA-template VMs. This allows these backups to contain all of the relevant disk and user information on them, while still being able to keep the instance running. I'm currently working on this version of the script. Once this script is successfully implemented, I can move it over to my Pi and begin using it from there. Over the break I should have way more time to work on this Pi - I'd like to spend that time getting what I wanted to have done for this design project finalized.
