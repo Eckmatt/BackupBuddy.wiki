@@ -12,3 +12,8 @@ The goal of this sprint is to create a blueprint for the overarching Deliverable
 ### Discrete Tasks
 * Create Plan
 * Narrow Scope
+
+
+
+## Week 3 Reflection
+I did not accomplish much work on my capstone this week. I ended up falling behind on some other work for another class and I couldn't spend much time on it. I'm a little worried that this will become a pattern and I'll have a hard time sitting down and actually working on thing, much like last semester. I think if I can really set myself up with some clear objectives for what I want done next week, I can get it done. In the mean time, I've been looking into how store credentials via powershell, and I think I might have a way to make this work.
