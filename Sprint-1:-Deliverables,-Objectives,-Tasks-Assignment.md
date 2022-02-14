@@ -21,4 +21,8 @@ I did not accomplish much work on my capstone this week. I ended up falling behi
 # Sprint 1 Report/Demonstration
 For this sprint, I ended up completing my powershell credential function. I've been continuing to fall behind with my work on the project, as I've had a hard time scheduling it in with the rest of my work. Without anyone or anything to really hold myself accountable on the work outside of monthly check ins, its difficult to budget time for this project and really use said time effectively. That being said, I think the credential manager came out well - its an important function of what the program will ultimately be, and it was good to get set up. The actual file backup script is fairly easy to complete, and in working on this project I'm realizing that it makes more sense to devote more time to the user interface and overhead kind of tasks, those being the things that I am not as confident making.
 
+
+## Week 4 Reflection
+I think much of my reflections for this week are encapsulated in the above paragraph, but this week I did finish my credential manager function, which I think is intuitive enough that works well without being too difficult to understand. I look forward to meeting with Adam and hopefully addressing some of the problems that I spoke about in my Report.
+
 Link to Project Board: https://github.com/Eckmatt/ChamplainCapstone/projects/3
