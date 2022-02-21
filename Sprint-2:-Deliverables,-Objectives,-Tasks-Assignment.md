@@ -16,4 +16,5 @@ The Goal of this sprint is to create my credential manager script, and create a 
 * Completion of Vsphere
 
 
-### Week 
+### Week 5 Reflection
+This week, I finished a working version of the credential manager and started creating something akin to the vsphere script prototype. The credential manager still needs work, but it technically is in a place where it works. I think this week I've definitely felt the virtue of putting in little bits of work to this project over the course of a week, and I feel like I might have a better grip on working on this project. My completion of a task has given me a confidence boost.
