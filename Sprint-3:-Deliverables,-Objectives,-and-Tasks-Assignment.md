@@ -14,3 +14,7 @@ The goal of this sprint is to finish creating a useful user interface that gives
 * Create Data Deletion
 * Manual Backup
 * Finishes "cloner"
+
+
+### Week 8 Reflection
+This week was spring break, and forgetting my laptop charger prevented me from working on my capstone project while I was home. I now have a bunch of VMs at my disposal in cyber.local, which does mean that I should be able to accurately test my "cloner" function. That being said, my cloner function will now become my priority for completing this week.
