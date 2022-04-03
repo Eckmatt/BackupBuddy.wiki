@@ -29,4 +29,4 @@ Worked on some finishing touches for the cloner function. The cloner by itself a
 
 
 #### Sources
-Good Site for a simple cloning feature that I took some information from: (https://www.simonlong.co.uk/blog/2010/05/05/powercli-a-simple-vm-backup-script/)[here]
+Good Site for a simple cloning feature that I took some information from: [https://www.simonlong.co.uk/blog/2010/05/05/powercli-a-simple-vm-backup-script/](here)
