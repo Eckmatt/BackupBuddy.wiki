@@ -24,3 +24,8 @@ For this sprint, my goal was to finish the project. Unfortunately, I have not do
 
 ### Week 13 Reflection
 This week I completed my delete functions as well as the directory utilities, which is the function that I'll be using to backup whatever directories the user wished to back up. These functions were actually fairly simple, although the delete functions did cause me some trouble as well as several learning moments about how Powershell stores and manages objects. Unfortunately, I was not able to complete as much as I would have liked to - tech rehearsal for our show which happened this weekend took up all of my weekend as well as all of my evenings this week, so I was unable to spend as much time on my project as I would have liked. I will have the project done and ready for you to present in another weeks time, and I look forward to showing it off.
+
+#### Sources
+Some things that helped me out:
+* [Removing Objects from Arrays](https://info.sapien.com/index.php/scripting/scripting-tips-tricks/removing-objects-from-arrays-in-powershell)
+* [Compress-Archive] (https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.archive/compress-archive?view=powershell-7.2)
