@@ -28,4 +28,4 @@ This week I completed my delete functions as well as the directory utilities, wh
 #### Sources
 Some things that helped me out:
 * [Removing Objects from Arrays](https://info.sapien.com/index.php/scripting/scripting-tips-tricks/removing-objects-from-arrays-in-powershell)
-* [Compress-Archive] (https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.archive/compress-archive?view=powershell-7.2)
+* [Compress-Archive](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.archive/compress-archive?view=powershell-7.2)
