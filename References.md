@@ -19,4 +19,8 @@
 | [9](references#9) | Danny. “How to Create a Powershell Menu GUI.” Smart Home Pursuits, 23 Feb. 2021, https://smarthomepursuits.com/how-to-create-a-powershell-menu-gui/.
 | |  |
 | [10](references#10) | 7-Zip Command-Line Examples. https://thedeveloperblog.com/7-zip-examples. Accessed 25 Apr. 2022.
+| |  |
+| [11](references#11) | Timalsina, Rohan. “Get Full Path of the Files in PowerShell.” Delft Stack, 13 Jan. 2022, https://www.delftstack.com/howto/powershell/get-full-path-of-the-files-in-powershell/.
+| |  |
+| [12](references#12) | “PowerTip: Use PowerShell to Delete Scheduled Task.” Scripting Blog, 16 Jan. 2015, https://devblogs.microsoft.com/scripting/powertip-use-powershell-to-delete-scheduled-task/.
 | |
