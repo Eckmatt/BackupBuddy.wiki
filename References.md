@@ -17,4 +17,6 @@
 | [8](references#8) | Cannot run dotnet command after installing 5.0 preview using snap · Issue #4446 · dotnet/core. (n.d.). GitHub. Retrieved October 13, 2021, from https://github.com/dotnet/core/issues/4446
 | |  |
 | [9](references#9) | Danny. “How to Create a Powershell Menu GUI.” Smart Home Pursuits, 23 Feb. 2021, https://smarthomepursuits.com/how-to-create-a-powershell-menu-gui/.
+| |  |
+| [10](references#10) | 7-Zip Command-Line Examples. https://thedeveloperblog.com/7-zip-examples. Accessed 25 Apr. 2022.
 | |
