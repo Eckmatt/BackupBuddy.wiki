@@ -6,7 +6,7 @@
 | |   |
 | [3](references#3) | [Liebowitz, Matt, et al. VMware VSphere Performance. [Electronic Resource] : Designing CPU, Memory, Storage, and Networking for Performance-Intensive Workloads. Wiley/Sybex, 2014.](search-ebscohost-com.cobalt.champlain.edu/login.aspx?direct=true&db=cat08107a&AN=cclc.b1584987&site=eds-live&scope=site.)
 | |  |
-| [4](references#4) | sdwheeler. (n.d.). Alternate ways to install powershell on linux—Powershell. Retrieved October 13, 2021, from https://docs.microsoft.com/en-us/powershell/scripting/install/install-other-linux
+| [4](references#4) | sdwheeler. Microsoft PowerShell Documentation. https://docs.microsoft.com/en-us/powershell/scripting/how-to-use-docs. Accessed 27 Apr. 2022.
 | |  |
 | [5](references#5) | adegeo. (n.d.). Install. Net on ubuntu—. Net. Retrieved October 13, 2021, from https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu
 | |  |
@@ -15,4 +15,6 @@
 | [7](references#7) | adegeo. (n.d.). Install. Net on ubuntu—. Net. Retrieved October 13, 2021, from https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu
 | |  |
 | [8](references#8) | Cannot run dotnet command after installing 5.0 preview using snap · Issue #4446 · dotnet/core. (n.d.). GitHub. Retrieved October 13, 2021, from https://github.com/dotnet/core/issues/4446
+| |  |
+| [9](references#9) | Danny. “How to Create a Powershell Menu GUI.” Smart Home Pursuits, 23 Feb. 2021, https://smarthomepursuits.com/how-to-create-a-powershell-menu-gui/.
 | |
